@@ -5,10 +5,10 @@
     var projectsData = {
         signature: {
             title: "Signature Analysis System",
-            stack: "Python, Spring Boot, PostgreSQL, React, Pytest, Cypress, Azure Blob Storage, Google Gemini AI, Zoom SDK, REST APIs | Tools: Cursor, Lovable",
+            stack: "Python, FastAPI, PostgreSQL, React, Pytest, Cypress, Azure Blob Storage, Google Gemini AI, Zoom SDK, REST APIs | Tools: Cursor, Lovable",
             desc: "Developed a full-stack AI-powered Signature Analysis platform for individual and business users, enabling secure signature analysis, consultation booking, AI-generated reports, business team management, and comprehensive back-office administration.",
             bullets: [
-                "Developed RESTful APIs using Spring Boot for user management, signature analysis, consultations, packages, and business workflows.",
+                "Developed RESTful APIs using FastAPI for user management, signature analysis, consultations, packages, and business workflows.",
                 "Built responsive React interfaces for user onboarding, signature uploads, consultation booking, dashboards, and business management.",
                 "Integrated Google Gemini AI to generate draft signature analysis reports based on uploaded signatures.",
                 "Implemented secure authentication with JWT, OTP verification, social login, password reset, and role-based access control.",
